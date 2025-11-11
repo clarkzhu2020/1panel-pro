@@ -21,7 +21,7 @@ $USE_SUDO mkdir -p /opt/1panel/resource/{apps,modules}
 
 # 创建开发配置文件
 echo "2. 创建配置文件..."
-$USE_SUDO tee /opt/1panel/conf/app.yaml > /dev/null <<EOF
+$USE_SUDO tee /opt/1panel/conf/app.yaml > /dev/null <<'EOF'
 base:
   mode: dev
   username: admin
@@ -53,7 +53,7 @@ log:
   log_name: 1panel
   log_suffix: log
   max_backup: 10
-
+EOF
 
 # 设置权限
 echo "3. 设置权限..."
@@ -78,4 +78,3 @@ echo "🌐 访问地址: http://localhost:9999/entrance"
 echo "👤 用户名: admin"
 echo "🔑 密码: 1panel123"
 echo ""
-
